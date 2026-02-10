@@ -16,7 +16,7 @@ build/
 .vscode/
 .DS_Store
 
-# Cursor / plan / communication artifacts (not for repo)
+# Plan / communication artifacts (not for repo)
 .cursor/
 *.plan.md
 **/plans/

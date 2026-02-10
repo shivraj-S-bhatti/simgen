@@ -21,7 +21,7 @@ scene.add_entity(gs.morphs.Box(pos=(0, 0, 0.5), size=(0.2, 0.2, 0.2)))
 scene.build()
 
 # 5. Run the simulation loop
-# The viewer is a separate desktop window — it may open behind Cursor; use Cmd+Tab or check the Dock.
-print("Viewer window opened (separate from terminal). Look for it behind this window or use Cmd+Tab.")
+# The viewer is a separate desktop window — it may open behind other windows; use Cmd+Tab or check the Dock.
+print("Viewer window opened (separate from terminal). Look for it behind other windows or use Cmd+Tab.")
 for i in range(1000):
     scene.step()

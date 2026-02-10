@@ -30,14 +30,16 @@ Config: `scripts/tasks/config.py`.
 
 ### Clips (recorded from sim)
 
-<video src="data/videos/reach/reach_000.mp4" controls width="480"></video>  
-*Reach*
+![Reach](data/videos/reach/reach_000.gif)  
+*Reach* — [Full clip (MP4)](data/videos/reach/reach_000.mp4)
 
-<video src="data/videos/pick_place/pick_place_000.mp4" controls width="480"></video>  
-*Pick-place*
+![Pick-place](data/videos/pick_place/pick_place_000.gif)  
+*Pick-place* — [Full clip (MP4)](data/videos/pick_place/pick_place_000.mp4)
 
-<video src="data/videos/push/push_000.mp4" controls width="480"></video>  
-*Push*
+![Push](data/videos/push/push_000.gif)  
+*Push* — [Full clip (MP4)](data/videos/push/push_000.mp4)
+
+Regenerating GIFs: run `./scripts/make_gifs.sh` from the repo root (requires ffmpeg).
 
 ## Recording videos
 
@@ -52,6 +54,7 @@ python scripts/run_task.py reach --record [--record-dir data/videos] [--runs 10]
 - `scripts/run_task.py` — CLI: reach | pick_place | push
 - `scripts/tasks/` — config, scene build, task logic
 - `tutorial/` — Genesis intro scripts
-- `data/videos/` — recorded MP4s (committed sample clips)
+- `data/videos/` — recorded MP4s and GIFs (committed sample clips)
+- `scripts/make_gifs.sh` — convert task MP4s to GIFs for README
 
 Docs: https://genesis-world.readthedocs.io/
