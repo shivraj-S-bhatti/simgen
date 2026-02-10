@@ -1,0 +1,8 @@
+# Genesis - robotics / embodied AI physics simulation
+# Install PyTorch first: https://pytorch.org/get-started/locally/
+# Then: pip install -r requirements.txt
+genesis-world
+
+# Optional: for reach task motion planning (collision-free path to target)
+# pip install ompl
+# ompl
